@@ -1,20 +1,35 @@
-Oi, eu sou o Wesley
+# Olá, sou Wesley Coelho
 
-Analista de Sistemas Pleno com 4+ anos em integrações via API e EDI em ambiente de microsserviços (logística / TMS). Estou migrando o foco para **engenharia de software backend**.
+Atuo com tecnologia e desenvolvimento de soluções para operações de negócio. Tenho experiência com integrações via API e EDI em ambientes de microsserviços, especialmente no contexto de logística e TMS, e venho aprofundando minha atuação em engenharia de software backend.
 
-## O que eu construo
-- **Point do Frango**: sistema de gestão que roda todo dia no meu próprio negócio (PDV, cozinha em tempo real, estoque por ficha técnica, caixa e financeiro).
-  Java 17 · Spring Boot 3 · PostgreSQL · Flyway · Docker · JWT · testes de concorrência.
+## Projetos
 
-## Stack
-Java 17 · Spring Boot · Spring Data JPA · Spring Security · JUnit 5 · PostgreSQL · MySQL · Docker · Swagger/OpenAPI · Git
+### Point do Frango
+Sistema de gestão utilizado na operação do negócio, com recursos de PDV, comandas, cozinha, entregas, estoque, caixa e financeiro.
 
-## Dia a dia
-Monitoro integrações com ELK, Grafana e New Relic e crio ferramentas internas de automação para analistas.
+**Tecnologias:** Java 17, Spring Boot, PostgreSQL, Flyway, Docker e GitHub Actions.
 
-## Em andamento
-- Controle financeiro pessoal
-- App de agendamento para profissionais de beleza
+### Agenda Beleza
+Projeto de gestão para profissionais e salões de beleza, iniciado com a operação do Nobile Studio e planejado para evoluir por etapas para um produto SaaS.
 
-📍 Santana de Parnaíba, SP · 🇧🇷 PT nativo · 🇺🇸 EN técnico (em evolução)
-📫 [LinkedIn](https://linkedin.com/in/wesley-coelho-149591209)
+**Tecnologias:** Java 17, Spring Boot, React, TypeScript e PostgreSQL (planejado).
+
+## Tecnologias e práticas
+
+- Java e Spring Boot
+- APIs REST e integrações
+- PostgreSQL, MySQL e modelagem de dados
+- Docker e automação de build
+- Testes automatizados
+- Git, CI/CD e observabilidade
+
+## Experiência
+
+- Integrações via API e EDI em ambientes de microsserviços.
+- Monitoramento com ELK, Grafana e New Relic.
+- Desenvolvimento de ferramentas internas e automações para operações.
+
+## Contato
+
+- [LinkedIn](https://linkedin.com/in/wesley-coelho-149591209)
+- Santana de Parnaíba, SP — Brasil
