@@ -4,15 +4,21 @@ Atuo com tecnologia e desenvolvimento de soluções para operações de negócio
 
 ## Projetos
 
-### Point do Frango
-Sistema de gestão utilizado na operação do negócio, com recursos de PDV, comandas, cozinha, entregas, estoque, caixa e financeiro.
+### [WESNEX PDV](https://github.com/wescoelho96/wesnex-pdv)
+Sistema de gestão para estabelecimentos alimentícios, originado de uma solução de uso próprio e em evolução para um produto comercial. Inclui PDV, comandas, cozinha, entregas, estoque, caixa e financeiro.
 
 **Tecnologias:** Java 17, Spring Boot, PostgreSQL, Flyway, Docker e GitHub Actions.
 
-### Agenda Beleza
-Projeto de gestão para profissionais e salões de beleza, iniciado com a operação do Nobile Studio e planejado para evoluir por etapas para um produto SaaS.
+### [WESNEX Agenda](https://github.com/wescoelho96/agenda-manicure)
+Projeto de gestão para profissionais e salões de beleza, com o Nobile Studio como operação piloto e evolução planejada para SaaS multiestabelecimento.
 
 **Tecnologias:** Java 17, Spring Boot, React, TypeScript e PostgreSQL (planejado).
+
+### WESNEX Control
+Plataforma central de acompanhamento dos projetos e operações, com módulos planejados de finanças e gestão de corridas. Documentação e integração em organização.
+
+### [WG LUCE](https://github.com/wescoelho96/wg-luce)
+Projeto de comércio eletrônico de produtos de beleza e lifestyle, com integração planejada ao ecossistema WESNEX.
 
 ## Tecnologias e práticas
 
