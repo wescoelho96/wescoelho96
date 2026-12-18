@@ -8,7 +8,7 @@ Atuo há mais de quatro anos com integrações de sistemas em ambientes de micro
 
 Estou aprofundando minha atuação em engenharia de software backend com Java e Spring Boot, aplicando conceitos de segurança, testes, consistência de dados e entrega contínua em projetos próprios.
 
-[LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/) · [Portfólio (código da página)](docs/index.html)
+[LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/) · [Portfólio profissional](https://wesley-coelho-dev.feycornbread64.chatgpt.site) · [E-mail](mailto:we.scoelho2019@gmail.com)
 
 ## Experiência profissional
 
@@ -25,7 +25,9 @@ Estou aprofundando minha atuação em engenharia de software backend com Java e 
 |---|---|
 | **[WESNEX PDV](cases/wesnex-pdv.md)** | Sistema iniciado para uma operação real de alimentação. Java 17, Spring Boot 3, PostgreSQL, Docker, SSE, JWT, testes automatizados e controle de concorrência do estoque. |
 | **WESNEX Agenda** | Gestão para profissionais e salões de beleza; piloto Nobile Studio. Projeto em evolução para SaaS multiestabelecimento, com foco em agenda, experiência mobile e isolamento de dados. |
-| **WG LUCE** | E-commerce de beleza e lifestyle, com integração planejada ao ecossistema de gestão. Em desenvolvimento. |
+| **WG & CO** | E-commerce e curadoria de produtos, com integração planejada ao Mercado Livre e links de afiliado próprios. Em desenvolvimento. |
+| **WESNEX Driver** | Gestão de corridas, metas diárias e análise de rentabilidade por tempo e distância, integrada ao Finance. Em desenvolvimento. |
+| **WESNEX Finance** | Gestão financeira, contas, metas e planejamento de fluxo de caixa, com integração planejada ao Driver. Em desenvolvimento. |
 | **WESNEX Control** | Organização e gestão integrada de projetos, com iniciativas em finanças e operações. Em desenvolvimento. |
 
 Os repositórios dos produtos comerciais são privados. Este perfil apresenta os casos técnicos sem disponibilizar dados de clientes, código proprietário ou credenciais. O status de cada produto é separado das funcionalidades em desenvolvimento.
@@ -45,7 +47,12 @@ Os repositórios dos produtos comerciais são privados. Este perfil apresenta os
 
 - Análise e Desenvolvimento de Sistemas — Estácio (cursando).
 - Técnico em Informática — Instituto Tecnológico de Barueri (ITB).
+- Formação contínua em tecnologia pela DIO (acesso vitalício adquirido).
 
 ## Contato
 
-Conecte-se comigo pelo [LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/) para conversar sobre integrações, automação e engenharia de software.
+Para oportunidades profissionais, integrações, automação, desenvolvimento backend e projetos freelance:
+
+- [LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/)
+- [E-mail: we.scoelho2019@gmail.com](mailto:we.scoelho2019@gmail.com)
+- [Site de portfólio](https://wesley-coelho-dev.feycornbread64.chatgpt.site)
