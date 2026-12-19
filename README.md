@@ -8,7 +8,7 @@ Atuo há mais de quatro anos com integrações de sistemas em ambientes de micro
 
 Estou aprofundando minha atuação em engenharia de software backend com Java e Spring Boot, aplicando conceitos de segurança, testes, consistência de dados e entrega contínua em projetos próprios.
 
-[LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/) · [Portfólio profissional](https://wesley-coelho-dev.feycornbread64.chatgpt.site) · [E-mail](mailto:we.scoelho2019@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/) · [Portfólio profissional](https://wescoelho96.github.io/) · [E-mail](mailto:we.scoelho2019@gmail.com)
 
 ## Experiência profissional
 
@@ -55,4 +55,4 @@ Para oportunidades profissionais, integrações, automação, desenvolvimento ba
 
 - [LinkedIn](https://www.linkedin.com/in/wesley-coelho-149591209/)
 - [E-mail: we.scoelho2019@gmail.com](mailto:we.scoelho2019@gmail.com)
-- [Site de portfólio](https://wesley-coelho-dev.feycornbread64.chatgpt.site)
+- [Site de portfólio](https://wescoelho96.github.io/)
